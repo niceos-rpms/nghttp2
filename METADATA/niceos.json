@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:nghttp2:nghttp2:*:*:*:*:*:*:*:*",
+      "reason": "github nghttp2/nghttp2"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "openssl-devel",
+      "pkgconfig",
+      "zlib-devel"
+    ],
+    "Provides": [
+      "pkgconfig(libnghttp2)"
+    ],
+    "Requires": [
+      "nghttp2(x86-64) = 1.66.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/nghttp2@1.66.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f9f659aad7021f93f5c81ef0bd4f38c92dcc02a256a34f197db2097df59b6cb7",
+  "metadata_format": 2,
+  "package_dir": "nghttp2",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/nghttp2.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "nghttp2-1.66.0.tar.xz",
+        "gost12": "fc2f9ac021ba14fc6567d08ddb1a688c9b9f5bd393a44082456e5f0b0aeb400a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "nghttp2-1.66.0.tar.xz",
+        "remote_url": "https://github.com/nghttp2/nghttp2/releases/download/v1.66.0/nghttp2-1.66.0.tar.xz",
+        "sha256": "00ba1bdf0ba2c74b2a4fe6c8b1069dc9d82f82608af24442d430df97c6f9e631",
+        "size": 1743992,
+        "token": "https://github.com/nghttp2/nghttp2/releases/download/v1.66.0/nghttp2-1.66.0.tar.xz",
+        "wanted": "nghttp2-1.66.0.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.66.0-1",
+    "gost12": "0095dbd90eb380085d200d92a809f1962890262813a36404a6d2f4a3f95611e7",
+    "license": "MIT",
+    "name_tag": "nghttp2",
+    "preprocessed_sha256": "d7f417078374513998c62e40613dc910367ffeacd5020cf1930d7f397c21eac5",
+    "release": "1",
+    "sha256": "04537377381d644959abef687299f05b172c7ec79ac279e8791160670195b6a3",
+    "summary": "HTTP/2 C library with HPACK",
+    "url": "https://nghttp2.org",
+    "version": "1.66.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "nghttp2/nghttp2"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "nghttp2.org"
+    ]
+  }
+}

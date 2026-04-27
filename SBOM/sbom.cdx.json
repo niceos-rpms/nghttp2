@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://nghttp2.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "nghttp2",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "nghttp2"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.66.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "04537377381d644959abef687299f05b172c7ec79ac279e8791160670195b6a3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f9f659aad7021f93f5c81ef0bd4f38c92dcc02a256a34f197db2097df59b6cb7"
+        }
+      ],
+      "purl": "pkg:rpm/nghttp2@1.66.0-1",
+      "type": "library",
+      "version": "1.66.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "00ba1bdf0ba2c74b2a4fe6c8b1069dc9d82f82608af24442d430df97c6f9e631"
+        }
+      ],
+      "name": "nghttp2-1.66.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/nghttp2/nghttp2/releases/download/v1.66.0/nghttp2-1.66.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "nghttp2-1.66.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://nghttp2.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "nghttp2",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "nghttp2"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.66.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "04537377381d644959abef687299f05b172c7ec79ac279e8791160670195b6a3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f9f659aad7021f93f5c81ef0bd4f38c92dcc02a256a34f197db2097df59b6cb7"
+        }
+      ],
+      "purl": "pkg:rpm/nghttp2@1.66.0-1",
+      "type": "library",
+      "version": "1.66.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
