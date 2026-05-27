@@ -1,6 +1,6 @@
 Name:           nghttp2
 Version:        1.66.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        HTTP/2 C library with HPACK
 Summary(ru):    Библиотека HTTP/2 на C с поддержкой HPACK
 License:        MIT
@@ -74,5 +74,10 @@ find %{buildroot} -type f -name '*.la' -delete
 
 
 %changelog
+* Wed May 27 2026 NiceOS Team <support@niceos.ru> - 1.66.0-2
+- EN: Address security issue CVE-2026-27135 for nghttp2.
+- RU: Исправление проблемы безопасности CVE-2026-27135 в пакете nghttp2.
+
+
 * Sat Jan 10 2026 NiceOS Team <niceos@ncsgp.ru> - 1.66.0-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
